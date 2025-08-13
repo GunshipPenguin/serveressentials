@@ -338,7 +338,7 @@ minetest.register_globalstep(function(dtime)
 
 				-- Check if this player is doing an action
 				for _,keyPressed in pairs(player:get_player_control()) do
-					if keyPressed then
+					if keyPressed and keyPressed ~= 0 then
 						players[player_name]["last_action"] = minetest.get_gametime()
 					end
 				end
